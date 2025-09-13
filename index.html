@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | HARISHKARTHI</title>
+  <style>
+    /* ===== Global Styles ===== */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+    }
+    h1, h2, h3 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+    /* ===== Header ===== */
+    header {
+      background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      padding: 15px 0;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav a {
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    /* ===== Profile Section ===== */
+    .profile {
+      text-align: center;
+    }
+    .profile h1 {
+      margin-top: 20px;
+      font-size: 2.8rem;
+      color: #d81b60;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    }
+    .profile p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #444;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ===== Skills Section (Circular Progress) ===== */
+    .skills {
+      background: #fff;
+      border-radius: 20px;
+      padding: 50px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    .skills h2 {
+      color: #333;
+      margin-bottom: 30px;
+    }
+    .skill-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+    .skill {
+      text-align: center;
+    }
+    .circle {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: conic-gradient(#ff6f61 var(--percent), #eee 0deg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: #444;
+      font-size: 1.2rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .skill p {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    /* ===== Projects Section ===== */
+    .projects {
+      margin-top: 40px;
+    }
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .project {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s, background 0.3s;
+      text-align: center;
+    }
+    .project:hover {
+      transform: translateY(-5px);
+      background: #ffe0b2;
+    }
+    .project img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    .project h3 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: linear-gradient(90deg, #43cea2, #185a9d);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+      position: relative;
+    }
+    footer a {
+      display: inline-block;
+      margin-top: 10px;
+      background: #fff;
+      color: #185a9d;
+      padding: 8px 15px;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    footer a:hover {
+      background: #f1f1f1;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+      .profile h1 {
+        font-size: 2.2rem;
+      }
+      .circle {
+        width: 100px;
+        height: 100px;
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <a href="#profile">Profile</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
+
+  <!-- Profile -->
+  <section class="profile container" id="profile">
+    <h1>HARISHKARTHI</h1>
+    <p>Hi, I’m HARISHKARTHI – a passionate Web Developer who loves building colorful, responsive websites and creating interactive UI/UX experiences. I enjoy blending creativity with clean code to craft modern and engaging digital experiences.</p>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills container" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-grid">
+      <div class="skill">
+        <div class="circle" style="--percent: 324deg;">90%</div>
+        <p>HTML</p>
+      </div>
+      <div class="skill">
+        <div class="circle" style="--percent: 306deg;">85%</div>
+        <p>CSS</p>
+      </div>
+      <div class="skill">
+        <div class="circle" style="--percent: 252deg;">70%</div>
+        <p>JavaScript</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects container" id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project">
+        <img src="https://via.placeholder.com/300x200" alt="Portfolio Project">
+        <h3>Portfolio Website</h3>
+        <p>A personal website showcasing my skills, projects, and experience in a single-page colorful layout.</p>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/300x200" alt="E-commerce Project">
+        <h3>E-commerce UI</h3>
+        <p>A fully responsive online store interface with bright and modern design and product gallery.</p>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/300x200" alt="Blog Project">
+        <h3>Blog Platform</h3>
+        <p>A creative blog website with smooth navigation, images, and colorful UI components.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 HARISHKARTHI | Designed with ❤️ using HTML &amp; CSS</p>
+    <a href="#profile">⬆ Back to Top</a>
+  </footer>
+</body>
+</html>
